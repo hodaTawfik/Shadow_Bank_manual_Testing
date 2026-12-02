@@ -65,7 +65,7 @@ During testing, several high-severity architectural, security, and logical issue
 
 ## 🛠 Tools & Technologies Used
 - **Test Management:** Google Sheets
-- **Environment & Developer Tools:** Chrome DevTools, DevTools Network & Storage Tabs
+- **Environment & Developer Tools:** Microsoft Edge DevTools, DevTools Network & Storage Tabs
 - **API Testing:** Postman
 - **Defect Tracking & Version Control:** Git, GitHub Issues, Markdown Documentation
 
