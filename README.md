@@ -37,9 +37,27 @@ The application architecture is divided into two separate repositories managed b
 
 During testing, several high-severity architectural, security, and logical issues were identified:
 
-- 🚨 **[Critical] Client-Side Only Authentication:** Login logic is handled purely on the front-end without network requests or secure session management. [View Report](./bug-reports/BUG-04_Login_ClientSideAuthenticationOnly.md)
-- 🚨 **[Critical] Data & Schema Exposure:** 500 server errors leak raw SQL statements and H2 internal database schema directly on the UI. [View Report](./bug-reports/BUG-05_CreateAccount_RawSqlDataLeakOnServerError.md)
-- ⚠️ **[High] Missing Rate Limiting:** Unlimited failed login attempts allowed without temporary lockout or throttling. [View Report](./bug-reports/BUG-02_Login_MissingRateLimiting.md)
+| ID | Title | Module | Severity |
+|---|---|---|---|
+| [BUG-01](bug-reports/BUG-01-CreateUser_UsernameMissingInputTrimming.md) | Username missing input trimming | Create User | Low |
+| [BUG-02](bug-reports/BUG-02_Login_MissingRateLimiting.md) | Missing rate limiting | Login | High |
+| [BUG-03](bug-reports/BUG-03_Login_MissingInputLengthLimit.md) | Missing input length limit | Login | Low |
+| [BUG-04](bug-reports/BUG-04_Login_ClientSideAuthenticationOnly.md) | Client-side only authentication | Login | Critical |
+| [BUG-05](bug-reports/BUG-05_CreateUser_RawSqlDataLeakOnServerError.md) | Raw SQL / schema leak on server error | Create User | Critical |
+| [BUG-06](bug-reports/BUG-06_SearchUsers_MissingPartialSearchSupport.md) | Missing partial search support | Search Users | Low |
+| [BUG-07](bug-reports/BUG-07_SearchUsers_CaseSensitiveSearchMismatch.md) | Case-sensitive search mismatch | Search Users | Low |
+| [BUG-08](bug-reports/BUG-08_SearchUsers_UnhandledLeadingWhitespaces.md) | Unhandled leading whitespaces | Search Users | Low |
+| [BUG-09](bug-reports/BUG-09_SearchUsers_StaleResultsPersistOnSearchError.md) | Stale results persist on search error | Search Users | Medium |
+| [BUG-10](bug-reports/BUG-10_CreateUser_PasswordLengthSqlError.md) | Password length causes SQL error | Create User | High |
+| [BUG-11](bug-reports/BUG-11_CreateUser_DuplicatePhoneNumberAllowed.md) | Duplicate phone number allowed | Create User | Medium |
+| [BUG-12](bug-reports/BUG-12_CreateUser_FullNameAcceptsSpecialChars.md) | Full name accepts special characters | Create User | Low |
+| [BUG-13](bug-reports/BUG-13_CreateUser_WeakPhoneValidation.md) | Weak phone validation | Create User | Medium |
+| [BUG-14](bug-reports/BUG-14_CreateAccount_InvalidAccountNumberHandling.md) | Invalid account number handling | Create Account | Medium |
+| [BUG-15](bug-reports/BUG-15_CreateAccount_MissingMandatoryCreditLimit.md) | Missing mandatory credit limit | Create Account | Medium |
+| [BUG-16](bug-reports/BUG-16_CreateAccount_NegativeCreditLimitAllowed.md) | Negative credit limit allowed | Create Account | High |
+| [BUG-17](bug-reports/BUG-17_Transactions_ReferenceFieldIgnored.md) | Reference field ignored | Transactions | Medium |
+| [BUG-18](bug-reports/BUG-18_Transactions_SelfTransferSuccessWithoutBalanceChange.md) | Self-transfer succeeds without balance change | Transactions | Medium |
+| [BUG-19](bug-reports/BUG-19_Transactions_MissingAutomaticFeeCalculation.md) | Missing automatic fee calculation | Transactions | High |
 
 📂 **[Browse All Bug Reports Folder](./bug-reports/)** — *Check the full directory for functional, UI, and edge-case bug reports.*
 
