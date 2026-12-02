@@ -73,4 +73,4 @@ During testing, several high-severity architectural, security, and logical issue
 
 **Tested & Documented by:** Hoda Tawfik  
 **Role:** Software Quality Assurance Engineer  
-**Contact:** [Email](mailto:hodaa.tawfik11@gmail.com) | [LinkedIn](https://linkedin.com)
+**Contact:** [Email](mailto:hodaa.tawfik11@gmail.com) | [LinkedIn](https://www.linkedin.com/in/hoda-tawfik-0a4596245)
